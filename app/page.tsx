@@ -67,7 +67,7 @@ export default function LandingPage() {
                     Bem-vindo de volta, {user.name}!
                   </h1>
                   <p className="text-xl text-muted-foreground mb-8 leading-relaxed text-pretty">
-                    Continue suas conversas e mantenha-se conectado com sua equipe através do Lynx.
+                    Continue suas conversas e mantenha-se conectado com seus contatos.
                   </p>
                   <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                     <Button
@@ -93,11 +93,11 @@ export default function LandingPage() {
                     id="hero-heading"
                     className="text-5xl sm:text-6xl lg:text-7xl font-serif font-bold text-foreground mb-6 text-balance"
                   >
-                    Comunicação Profissional, Simplificada
+                    Comunicação Eficiente, Simplificada
                   </h1>
                   <p className="text-xl text-muted-foreground mb-8 leading-relaxed text-pretty">
-                    Lynx traz clareza e eficiência para conversas no ambiente de trabalho. Conecte-se com sua equipe
-                    através de comunicação organizada e focada em departamentos.
+                    Lynx traz clareza e eficiência para conversas em qualquer ambiente, em qualquer hora . Conecte-se com sua equipe e amigos 
+                    através de comunicação organizada e focada em um dashboard personalizado.
                   </p>
                   <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                     <Button
@@ -135,7 +135,7 @@ export default function LandingPage() {
                 Feito para Equipes Modernas
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed max-w-2xl mx-auto">
-                Tudo que você precisa para comunicação perfeita no trabalho, organizado e acessível.
+                Tudo que você precisa para comunicação perfeita, organizada e acessível.
               </p>
             </div>
 
@@ -145,9 +145,9 @@ export default function LandingPage() {
                 <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
                   <Users className="w-6 h-6 text-primary" aria-hidden="true" />
                 </div>
-                <h3 className="text-xl font-serif font-bold text-foreground mb-2">Organizado por Departamento</h3>
+                <h3 className="text-xl font-serif font-bold text-foreground mb-2">Organizado em um dashboard</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Conversas agrupadas por equipes e funções para fácil navegação e contexto.
+                  Conversas agrupadas em formato de paineis personalizados para fácil navegação e contexto.
                 </p>
               </article>
 
@@ -169,7 +169,7 @@ export default function LandingPage() {
                 </div>
                 <h3 className="text-xl font-serif font-bold text-foreground mb-2">Seguro e Privado</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Suas conversas são protegidas com padrões de segurança de nível empresarial.
+                  Suas conversas são protegidas com padrões de segurança de alto nivel.
                 </p>
               </article>
 
@@ -192,7 +192,7 @@ export default function LandingPage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="bg-primary rounded-2xl p-12 text-center">
               <h2 id="cta-heading" className="text-4xl font-serif font-bold text-primary-foreground mb-4">
-                Pronto para Transformar sua Comunicação no Trabalho?
+                Pronto para Descobrir sua Nova Forma de Comunicação?
               </h2>
               <p className="text-xl text-primary-foreground/90 mb-8 leading-relaxed max-w-2xl mx-auto">
                 Junte-se às equipes que já descobriram a calma e eficiência de conversas organizadas.
@@ -216,7 +216,7 @@ export default function LandingPage() {
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <LynxLogo />
             <p className="text-muted-foreground text-sm leading-relaxed">
-              © 2025 Lynx. Comunicação profissional no ambiente de trabalho.
+              © 2025 Lynx. Comunicação Sob Demanda.
             </p>
           </div>
         </div>

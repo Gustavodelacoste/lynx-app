@@ -23,8 +23,8 @@ const jomolhari = Jomolhari({
 })
 
 export const metadata: Metadata = {
-  title: "Lynx - Comunicação Profissional",
-  description: "Plataforma de comunicação profissional para o ambiente de trabalho",
+  title: "Lynx - Comunicação Eficiente",
+  description: "Plataforma de comunicação leve e eficiente para todo ambiente.",
   generator: "v0.app",
 }
 
